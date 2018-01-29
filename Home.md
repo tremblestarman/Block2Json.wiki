@@ -5,7 +5,7 @@
 * ### 下载地址
     * [[R0.1.0]](https://pan.baidu.com/s/1dGqWKH7) 
     * [[R0.1.0-T]](https://pan.baidu.com/s/1dmZhwE)
-* ### 前期版本
+* ### 前期项目
     * [[Schematic-Json]](https://github.com/tremblestarman/Schematic-Json)
 ***
 
