@@ -23,7 +23,7 @@
             ├────┤ (String) Name : 所引用的ModelInfo.(后缀.json是必要的)
             ├────┤ (String) Params : ModelInfo的条件参数.
             └───┬┤ (Compound) Textures : 模型引用全部的材质.
-                └───┬┤ (Compound) A Texture : 材质信息.
+                └───┬┤ (Compound) A Texture : 材质名.
                     ├────┤ (String) Path : 材质路径.(相对于texture根目录)
                     └────┤ (String) Params : 材质参数.
 ```
