@@ -16,6 +16,7 @@
         │       ├────┤ (String) Params : 条件参数.
         │       └───┬┤ (Compound) RelativeBlocks : 在相对位置的符合条件所有方块.
         │           └───┬┤ (Compound) A RelativeBlock : 在相对位置的符合条件方块.
+        │               │                               (表达式同filter_blocks)
         │               ├────┤ (Int) X : X轴相对坐标.
         │               ├────┤ (Int) Y : Y轴相对坐标.
         │               └────┤ (Int) Z : Z轴相对坐标.
