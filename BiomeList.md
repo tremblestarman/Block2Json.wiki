@@ -4,7 +4,7 @@
 
 ##### ` Biome.json `定义所有生物群系。
 
-关于` 生物群系 `更多信息详见：[[Wiki-Biome]](https://minecraft-zh.gamepedia.com/Biome)
+关于` 生物群系 `更多信息详见：[[Wiki-Biome]](https://minecraft.gamepedia.com/Biome)
 
 ***
 
