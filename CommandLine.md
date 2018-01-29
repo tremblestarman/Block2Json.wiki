@@ -1,8 +1,8 @@
 # 命令行指令
 
-* [Version](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-version)
-* [Unlimit](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-unlimit)
-* [nocompress](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-nocompress)
+* [version](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-version)
+* [unlimit](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-unlimit)
+* [noompress](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-nocompress)
 * [smooth](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-smooth)
 * [nopause](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-nopause)
 * [log](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-log)
