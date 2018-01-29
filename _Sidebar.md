@@ -11,3 +11,8 @@
     * [biome](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-biome)
     * [filter_classes](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-filter_classes)
     * [filter_blocks](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-filter_blocks)
+## 资源
+* [BlockInfos](https://github.com/tremblestarman/Block2Json/wiki/BlockInfos)
+* [BlockTags](https://github.com/tremblestarman/Block2Json/wiki/BlockTags)
+* [ModelInfos](https://github.com/tremblestarman/Block2Json/wiki/ModelInfos)
+* [BiomeList](https://github.com/tremblestarman/Block2Json/wiki/BiomeList)
