@@ -147,6 +147,6 @@ filter_classes=Full-Block.json;1[0];stone[1];minecraft:oak_trapdoor[facing=north
 ▶ 滤器格式：  
 
 ```
-BlockInfo.json;Id[Data]; ...
+BlockTag.json;Id[Data]; ...
 ```
  (`.json`不可省略且表示［`BlockInfo`］、用`;`分隔不同的［`Block`］、`Id`和`Data`既支持数字也支持字符串)
