@@ -22,10 +22,10 @@
         │               └────┤ (Int) Z : Z轴相对坐标.
         └───┬┤ (List) Elements : 该模型全部的元素.
             └───┬┤ (Compound) An Element : 一个元素.
-                ├───┬┤ (String List) From : 元素的起始点.
+                ├───┬┤ (String List) from : 元素的起始点.
                 │   └────┤ (String) Expression : 坐标表达式.(三个表达式依次代表x,y,z)
                 │                   ('$sx'、'$sy'、'$sz'继承BlockInfo中的Size)
-                ├───┬┤ (String List) To : 元素的终止点.
+                ├───┬┤ (String List) to : 元素的终止点.
                 │   └────┤ (String) Expression : 坐标表达式.(三个表达式依次代表x,y,z)
                 │                   ('$sx'、'$sy'、'$sz'继承BlockInfo中的Size)
                 └────┤ (String) Texture : 材质名 (匹配BlockInfo的Model中的A Texture)
