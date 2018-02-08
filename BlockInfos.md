@@ -8,7 +8,7 @@
 
 ### Class.json
 ```
-┏┤ (List) A Block Class : 储存了全部方块组.
+┏┤ (List) A Block Class : 储存了全部方块.
 ┖───┬┤ (List) A BlockInfo List : 同一方块的不同变种.
     └───┬┤ (Compound) A BlockInfo : 储存一个方块的所有信息.
         ├────┤ (Double) VersionFrom : 所适用的起始版本.(值为0表示无需规定起始版本)
