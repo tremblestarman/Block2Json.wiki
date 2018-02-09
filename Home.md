@@ -3,6 +3,8 @@
 ### 将方块转化为Json模型
 
 * ### 下载地址
+    * [[R0.1.2]](https://pan.baidu.com/s/1bq7q2qb) 
+    * [[R0.1.1]](https://pan.baidu.com/s/1pNaEfQb) 
     * [[R0.1.0]](https://pan.baidu.com/s/1dGqWKH7) 
     * [[R0.1.0-T]](https://pan.baidu.com/s/1dmZhwE)
 * ### 前期项目
@@ -14,6 +16,8 @@
     * [version](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-version)
     * [unlimit](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-unlimit)
     * [nocompress](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-nocompress)
+    * [hollow](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-hollow)
+    * [fillflow](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-fillflow)
     * [smooth](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-smooth)
     * [nopause](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-nopause)
     * [log](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-log)
