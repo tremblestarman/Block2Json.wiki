@@ -2,6 +2,19 @@
 
 ### Block2Json
 
+#### ◎R0.1.2
+
+* 修复了hollow存在的bug
+* 修复了fillflow存在的bug
+* 统一了引用格式
+* 修复了All.json
+
+#### ◎R0.1.1
+
+* 增加了compress，hollow，fillflow命令
+* 增加hollow过程，即镂空实心区域，可用于对模型二次处理，靠hollow命令设定
+* 增加fillflow过程，即填充区域，可用于对模型二次处理及压缩，靠fillflow命令设定
+
 #### ◎R0.1.0
 
 * 优化了压缩算法，提高了压缩效率
