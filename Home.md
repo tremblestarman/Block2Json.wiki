@@ -16,6 +16,7 @@
     * [version](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-version)
     * [unlimit](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-unlimit)
     * [nocompress](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-nocompress)
+    * [surface](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-surface)
     * [hollow](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-hollow)
     * [fillflow](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-fillflow)
     * [smooth](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-smooth)
