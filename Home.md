@@ -12,7 +12,7 @@
 ***
 
 ## 命令行
-* [指令](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#%E5%91%BD%E4%BB%A4%E8%A1%8C%E6%8C%87%E4%BB%A4)
+* [命令](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#%E5%91%BD%E4%BB%A4%E8%A1%8C%E6%8C%87%E4%BB%A4)
     * [version](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-version)
     * [unlimit](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-unlimit)
     * [nocompress](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-nocompress)
@@ -25,7 +25,7 @@
     * [biome](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-biome)
     * [filter_classes](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-filter_classes)
     * [filter_blocks](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-filter_blocks)
-## 可自定义资源文件
+## 资源文件
 * [BlockInfos](https://github.com/tremblestarman/Block2Json/wiki/BlockInfos)
 * [BlockTags](https://github.com/tremblestarman/Block2Json/wiki/BlockTags)
 * [ModelInfos](https://github.com/tremblestarman/Block2Json/wiki/ModelInfos)
