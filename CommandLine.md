@@ -209,7 +209,7 @@ filter_classes=Full-Block.json;1[0];stone[1];minecraft:oak_trapdoor[facing=north
 
 ▷ 将所选的［`Block`］从资源列表中过滤掉  
 ▷ 模型中不会出现所选的［`Block`］中所对应的元素  
-▶ 滤器格式(即`方块集合表达式`)：  
+▶ 滤器格式  (即`方块集合表达式`)：  
 
 ```
 BlockTag.json;Id[Data]; ...
