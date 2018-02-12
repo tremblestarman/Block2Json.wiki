@@ -1,8 +1,11 @@
-# 命令行指令
+# 命令行命令
 
 * [version](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-version)
 * [unlimit](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-unlimit)
-* [noompress](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-nocompress)
+* [nocompress](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-nocompress)
+* [surface](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-surface)
+* [hollow](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-hollow)
+* [fillflow](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-fillflow)
 * [smooth](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-smooth)
 * [nopause](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-nopause)
 * [log](https://github.com/tremblestarman/Block2Json/wiki/CommandLine#-log)
@@ -14,6 +17,8 @@
 ## ◎ version=
 
 ### 『用于定义模型所适用的版本』
+
+![img](https://i.loli.net/2018/02/13/5a81bc6e7ea15.png)
 
 #### ep:
 ```
@@ -41,13 +46,14 @@ unlimit
 启用后，模型大小不会被程序缩至2^3
 
 ▷ 即便启用，模型导入后仍将被游戏自动缩至2^3  
-▷ 对于大小在$2^3$内的模型（即原方块集合的规模在32^3内）无效  
+▷ 对于大小在2^3内的模型（即原方块文件的长宽高在32^3内）无效  
 ▶ 不启用将省去导入时游戏缩放模型的过程，提升模型的导入速度  
-
 ------
 ## ◎ nocompress
 
 ### 『不对模型进行压缩』
+
+![img](https://i.loli.net/2018/02/13/5a81bc6cacfcc.png)
 
 #### ep: 
 ```
@@ -55,13 +61,65 @@ nocompress
 ```
 启用后，跳过压缩过程，模型将保留原始的文件大小
 
-▷ 压缩的原理是删除不可见面   
+▷ 压缩的原理是删除元素中的重合面  
 ▶ 压缩是压缩模型文件大小，并降低导入模型后在游戏内的资源消耗  
+
+------
+## ◎ surface
+
+### 『仅保留表面』
+
+#### ep: 
+```
+surface
+```
+启用后，删除所有不可见面，仅保留表面
+
+▷ 对模型进一步压缩，尤其是对空心的物体  
+▷ 处理时间很长  
+▶ 基于模型的面处理，十分精准  
+
+------
+## ◎ hollow
+
+### 『镂空实心物体内部』
+
+![img](https://i.loli.net/2018/02/13/5a81bc73d9dba.png)
+
+#### ep: 
+```
+hollow
+```
+启用后，镂空实心物体内部。
+
+▷ 将方块元素作为立方体元素处理
+▶ 会在一定程度上增加模型的大小  
+
+------
+## ◎ fillflow
+
+### 『液体填充』
+
+
+![img](https://i.loli.net/2018/02/13/5a81bc6c2142c.png)
+
+#### ep: 
+```
+fillflow=(7,7,7)35[1]
+```
+在坐标(7,7,7)生成液体流，液体浸没的区域被填充为橙色羊毛
+
+▷ 将方块元素作为立方体元素处理
+▷ 加上前缀'r'进行反向填充处理
+▶ 一般可以用`r(0,0,0)air`快速删去不可见面（前提启用`compress`）  
 
 ------
 ## ◎ smooth
 
 ### 『使用平滑材质』
+
+![img](https://i.loli.net/2018/02/13/5a81bc71bc593.png)
+
 #### ep: 
 
 ```
@@ -69,8 +127,8 @@ smooth
 ```
 启用后，同种方块将使用统一的材质
 
-▷ 主要控制元素的`uv`  
-▷ 不启用时，元素的`uv`是随机的  
+▷ 主要控制元素的`uv`，让材质平滑  
+▷ 不启用时，元素的`uv`是随机的，让材质有噪点  
 
 ------
 
@@ -83,7 +141,7 @@ smooth
 nopause
 ```
 
- 忽略暂停，并自动退出
+忽略所有错误导致的暂停，并自动退出
 
 ------
 
@@ -103,6 +161,8 @@ log
 
 ### 『用于定义模型所在的生物群系』
 
+![img](https://i.loli.net/2018/02/13/5a81bc5d04cdf.png)
+
 #### ep: 
 ```
 biome=TheVoid
@@ -118,6 +178,8 @@ biome=TheVoid
 ## ● filter_classes=
 
 ### 『过滤所选的模型类型』
+
+![img](https://i.loli.net/2018/02/13/5a81bc6f78d4d.png)
 
 #### ep: 
 ```
@@ -136,6 +198,8 @@ BlockInfo.json; ...
 ## ● filter_blocks=
 
 ### 『过滤所选的模型类型』
+
+![img](https://i.loli.net/2018/02/13/5a81bc5edb9c9.png)
 
 #### ep: 
 ```
