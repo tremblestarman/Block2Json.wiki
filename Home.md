@@ -2,6 +2,9 @@
 
 ### 将方块转化为Json模型
 
+* ### 发布页
+#### [Mcbbs](http://www.mcbbs.net/thread-781432-1-1.html)
+
 * ### 下载地址
     * [[R0.1.2]](https://pan.baidu.com/s/1jJ7cmMi) 
     * [[R0.1.1]](https://pan.baidu.com/s/1pNaEfQb) 
